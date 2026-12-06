@@ -1,0 +1,92 @@
+[
+    [
+        "A002",
+        "Mouse",
+        20,
+        20
+    ],
+    [
+        "A003",
+        "Monitor",
+        8,
+        10
+    ],
+    [
+        "A004",
+        "Audifonos",
+        12,
+        10
+    ],
+    [
+        "A005",
+        "Memoria USB",
+        25,
+        30
+    ],
+    [
+        "A006",
+        "Disco SSD",
+        4,
+        12
+    ],
+    [
+        "A007",
+        "Camara web",
+        7,
+        10
+    ],
+    [
+        "A008",
+        "Parlante",
+        9,
+        8
+    ],
+    [
+        "A009",
+        "Cable HDMI",
+        3,
+        15
+    ],
+    [
+        "A010",
+        "Cargador",
+        14,
+        15
+    ],
+    [
+        "A011",
+        "Portatil",
+        6,
+        5
+    ],
+    [
+        "A012",
+        "Router",
+        2,
+        8
+    ],
+    [
+        "A013",
+        "Mousepad",
+        20,
+        15
+    ],
+    [
+        "A014",
+        "Memoria RAM",
+        5,
+        10
+    ],
+    [
+        "A015",
+        "Adaptador USB",
+        10,
+        10
+    ],
+    [
+        "A016",
+        "Teclado Inalambrico USB",
+        5,
+        12
+    ]
+]
